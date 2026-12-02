@@ -1,6 +1,7 @@
 """New AI-assisted offline synthetic regression example; not recovered research evidence."""
 import unittest
 
+
 def review_headers(headers):
     # Synthetic saved metadata; no network connections.
     normalized = {k.lower():v.strip().lower() for k,v in headers.items()}
